@@ -1,0 +1,7 @@
+text,group,words,removed,random_mean,random_sd,z,share_random_below
+politics_m,gender,12,0.06048,0.01218,0.007225,6.686,1
+politics_f,gender,12,0.0552,0.01233,0.0064,6.699,1
+domestic_m,gender,12,0.07981,0.03419,0.02327,1.96,0.92
+domestic_f,gender,12,0.08842,0.0336,0.0205,2.674,0.99
+rights_m,gender,8,0.02129,0.01249,0.0115,0.7656,0.82
+rights_f,gender,8,0.02207,0.01383,0.01264,0.6515,0.79

@@ -1,0 +1,7 @@
+model,checkpoint,docs,median_r,ci_lo,ci_hi,share_neg,p_wilcoxon,pooling,first_quintile_share,p_bh
+jina,jina-embeddings-v3,50,-0.4616,-0.5339,-0.3598,0.9,9.521e-13,mean,1.431,5.713e-12
+qwen,Qwen3-Embedding-0.6B,50,-0.328,-0.4435,-0.2202,0.84,3.085e-09,last token,1.31,9.256e-09
+mgte,gte-multilingual-base,50,-0.2553,-0.3619,-0.1861,0.84,9.051e-08,CLS,1.187,1.81e-07
+xp,all-mpnet-base-v2,50,-0.2361,-0.2768,-0.1881,0.76,1.86e-06,mean,1.264,2.79e-06
+gtr,gtr-t5-base,50,-0.172,-0.2672,-0.06725,0.74,0.0004886,mean,1.097,0.0005863
+anc,mpnet-base (no contrastive),50,-0.03593,-0.1388,0.04742,0.56,0.5591,mean,1.007,0.5591

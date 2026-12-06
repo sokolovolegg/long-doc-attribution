@@ -1,0 +1,9 @@
+text,group,words,removed,random_mean,random_sd,z,share_random_below
+canada,country,2,0.02425,0.0006604,0.0009079,25.98,1
+canada,name,12,0.03137,0.003889,0.002341,11.74,1
+switzerland,country,2,0.02963,0.0005347,0.0007627,38.14,1
+switzerland,name,12,0.0221,0.003717,0.0022,8.354,1
+russia,country,2,0.01305,0.0006076,0.0006751,18.43,1
+russia,name,12,0.01894,0.003695,0.002142,7.116,1
+mexico_short,country,2,0.009195,0.0005708,0.0006792,12.7,1
+mexico_short,name,12,0.01998,0.003793,0.002385,6.789,1

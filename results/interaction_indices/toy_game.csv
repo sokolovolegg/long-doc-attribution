@@ -1,0 +1,4 @@
+index,sum,expected,efficient,main 0,main 1,main 2,main 3,main 4,"(0,1)","(2,3)","(0,4)"
+SII,24.83,16,False,2.5,3.5,2,3,5,3,-2,-8.882e-16
+STII,16,16,True,1,2,3,4,5,3,-2,4.441e-16
+FSII,16,16,True,1,2,3,4,5,3,-2,-4.727e-12

@@ -1,0 +1,7 @@
+dataset,eng_all,eng_Classification,eng_Clustering,eng_STS,longembed_real
+ContractNLI,-0.06667,-0.6571,0.3167,-0.05,0.1167
+CUAD,-0.6167,-0.2,-0.4833,-0.6667,-0.4667
+Inspec,0.2316,-0.03431,0.06623,0.1789,0.2677
+CNN/DM,0.5333,-0.02857,0.2667,0.6333,0.2333
+WikiHow,0.06667,-0.08571,-0.1167,0.1667,0.2
+arXiv-PubMed,0.9,0.3714,0.6667,0.8167,0.85

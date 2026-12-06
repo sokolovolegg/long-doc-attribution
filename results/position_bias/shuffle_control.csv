@@ -1,0 +1,13 @@
+order,genre,position,docs,median_r,ci_lo,ci_hi,p_wilcoxon,p_bh
+original,news,new,23,-0.3113,-0.45,-0.2476,5.96e-06,3.576e-05
+original,news,original,23,-0.3113,-0.45,-0.2476,5.96e-06,3.576e-05
+original,scientific,new,17,-0.3602,-0.4839,-0.2574,1.526e-05,3.662e-05
+original,scientific,original,17,-0.3602,-0.4839,-0.2574,1.526e-05,3.662e-05
+reversed,news,new,23,-0.2184,-0.3064,-0.1436,0.0002148,0.0003222
+reversed,news,original,23,0.2184,0.1436,0.3064,0.0002148,0.0003222
+reversed,scientific,new,17,0.1226,-0.1826,0.2654,0.3778,0.3778
+reversed,scientific,original,17,-0.1226,-0.2654,0.1826,0.3778,0.3778
+shuffled,news,new,23,-0.2206,-0.3056,-0.1467,0.0001278,0.0002556
+shuffled,news,original,23,-0.1237,-0.2362,0.02075,0.05625,0.0675
+shuffled,scientific,new,17,-0.2776,-0.3504,-0.1502,1.526e-05,3.662e-05
+shuffled,scientific,original,17,-0.2096,-0.389,-0.04715,0.0002899,0.0003866

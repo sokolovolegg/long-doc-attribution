@@ -1,0 +1,5 @@
+text,country_mean,country_std,name_mean,name_std,other_mean,other_std
+canada,5.311,1.011,1.407,0.1921,0.9605,0.003663
+mexico_short,3.87,1.164,1.213,0.1715,0.9757,0.004302
+russia,3.01,1.037,1.25,0.2185,0.9795,0.005429
+switzerland,6.737,1.142,1.308,0.04048,0.9556,0.005269

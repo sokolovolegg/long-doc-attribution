@@ -1,0 +1,7 @@
+,labels,docs,models,units per doc,labelled share
+ContractNLI,human,50,9,77.5,0.1764
+CUAD,human,47,9,79,0.1008
+Inspec,human,145,21,119,0.1869
+CNN/DM,oracle,200,9,29,0.08355
+WikiHow,oracle,300,9,26,0.09227
+arXiv-PubMed,oracle,80,9,68,0.04467

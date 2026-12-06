@@ -1,0 +1,7 @@
+level,estimator,docs,median_r,p_wilcoxon
+semantic,shapiq 4n,72,-0.01638,0.4555
+semantic,lasso 8n,72,-0.3639,1.659e-13
+sentence,shapiq 4n,75,0.007776,0.6271
+sentence,lasso 8n,75,-0.3164,1.438e-13
+token,shapiq 4n,78,-0.02842,0.1411
+token,lasso 8n,78,-0.3296,1.965e-14

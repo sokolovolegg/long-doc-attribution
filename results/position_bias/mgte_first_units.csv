@@ -1,0 +1,7 @@
+level,genre,unit 1,unit 2,unit 3
+semantic,news,1.678,1.177,1.103
+semantic,scientific,3.722,1.49,1.22
+sentence,news,1.897,1.25,1.085
+sentence,scientific,4.36,1.265,1.331
+token,news,2.249,1.307,1.082
+token,scientific,4.073,1.482,1.224

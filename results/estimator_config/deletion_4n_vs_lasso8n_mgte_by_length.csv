@@ -1,0 +1,10 @@
+lv,bucket,new_lasso8n,old_4n
+semantic,short,0.06277,0.02886
+semantic,medium,0.06504,0.006646
+semantic,long,0.0489,0.009307
+sentence,short,0.06767,0.02158
+sentence,medium,0.06715,0.01701
+sentence,long,0.05035,0.005271
+token,short,0.08113,0.01847
+token,medium,0.08934,0.02375
+token,long,0.06562,0.01504

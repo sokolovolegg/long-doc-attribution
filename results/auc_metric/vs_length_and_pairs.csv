@@ -1,0 +1,7 @@
+,models,mean diff vs length,above length (Holm),below length (Holm),model pairs,pairs different (Holm)
+ContractNLI,9,-0.1164,0,9,36,13
+CUAD,9,-0.1097,0,9,36,9
+Inspec,21,0.0115,3,1,210,0
+CNN/DM,9,0.1243,9,0,36,19
+WikiHow,9,0.0463,9,0,36,2
+arXiv-PubMed,9,0.05149,3,0,36,0

@@ -1,0 +1,7 @@
+type,budget,SII,STII,FSII
+lexical,100,0.6233,0.5281,0.6763
+lexical,300,0.9283,0.7562,0.9219
+lexical,1024,1,1,1
+paraphrase,100,0.6776,0.5666,0.7158
+paraphrase,300,0.9344,0.7918,0.936
+paraphrase,1024,1,1,1

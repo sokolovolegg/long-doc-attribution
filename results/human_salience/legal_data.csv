@@ -1,0 +1,9 @@
+,ContractNLI,CUAD
+docs,58,59
+sentences per doc,59.5,65
+words per doc,1206,1240
+labelled share,0.2015,0.08935
+labelled share (label2),0.2015,0.06027
+"words, unlabelled",5,11
+"words, labelled",30,25
+labelled with <= 2 words,0.184,0.05621

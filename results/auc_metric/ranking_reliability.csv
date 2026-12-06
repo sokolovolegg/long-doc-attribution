@@ -1,0 +1,7 @@
+,docs with 3 seeds,seed sd (noise),model sd (signal),"seed ranking Spearman, mean","seed ranking Spearman, min","split-half Spearman, mean","split-half Spearman, 5th pct",signal / noise
+ContractNLI,12,0.008317,0.02171,0.5333,0.3833,0.7578,0.5333,2.61
+CUAD,12,0.01504,0.01304,0.7444,0.7167,0.8216,0.6333,0.8672
+Inspec,145,0.00283,0.01845,0.9835,0.9779,0.9166,0.8558,6.52
+CNN/DM,20,0.0204,0.02639,0.7222,0.6667,0.5778,0.45,1.294
+WikiHow,30,0.01841,0.01702,0.7611,0.7167,0.5503,0.1833,0.9246
+arXiv-PubMed,12,0.04261,0.02171,0.7778,0.6667,0.5859,0.2167,0.5095

@@ -1,0 +1,9 @@
+scorer,AUC,p_vs_ours,precision@k,p_prec_vs_ours
+Ours,0.7697,,0.4855,
+Position,0.6003,1.818e-23,0.3012,3.226e-21
+Length,0.7562,0.2209,0.3746,9.26e-14
+tf,0.4985,2.647e-26,0.1501,1.76e-25
+content word,0.7457,0.003098,0.4284,4.136e-05
+-zipf,0.7989,9.335e-05,0.4169,4.75e-08
+tf x content,0.8087,1.288e-06,0.4495,0.009122
+"Ours, baselines removed",0.5817,1.999e-15,,

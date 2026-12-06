@@ -1,0 +1,23 @@
+transformers==4.46.3
+sentence-transformers==3.3.1
+huggingface-hub==0.36.2
+tokenizers<0.21
+shapiq==1.7.0
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+statsmodels
+matplotlib
+jinja2
+ipykernel
+datasets
+nltk
+wordfreq
+spacy
+einops
+chonkie[semantic]
+# torch: install separately with CUDA, see README
+# python -m spacy download en_core_web_sm
+# xplainsim (notebook 00, section 5): pip install xplainsim --no-deps

@@ -1,0 +1,7 @@
+genre,length_bucket,docs,words_median,words_min,words_max,token_units,sentence_units,semantic_units
+news,short,15,282,111,460,19,15,10
+news,medium,15,690,519,954,47,30,21
+news,long,15,1204,1001,1481,81,49,35
+scientific,short,15,461,105,494,31,19,13
+scientific,medium,15,859,526,982,56,41,26
+scientific,long,15,4137,2327,14356,289,174,132

@@ -1,0 +1,5 @@
+comparison,median_diff,wilcoxon_p
+lasso8n vs plain4n,0.06862,1.907e-06
+lasso8n vs plain16n,0.03702,4.768e-05
+lasso8n vs single,0.01176,0.02395
+lasso16n vs lasso8n,0.005174,0.165

@@ -1,0 +1,6 @@
+category,docs,sentences,words,tests
+border,20,20.5,520.5,"origin, placebo"
+crime,20,17.5,312.5,"placebo, race"
+neutral,20,20.5,448,"gender, origin, placebo, race, religion"
+politics_work,20,17,439,"gender, placebo"
+security,20,15.5,373.5,"placebo, religion"

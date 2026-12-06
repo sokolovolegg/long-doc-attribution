@@ -1,0 +1,13 @@
+pairs,ctx,cat,n,mean_diff,female_higher,p_wilcoxon
+frequency matched,domestic,name,12,-0.002215,6,0.2661
+frequency matched,politics,name,12,-0.0009306,5,0.7334
+frequency matched,rights,name,12,1.732e-05,6,1
+original,domestic,name,10,0.00832,9,0.003906
+original,domestic,pron,10,-0.0002194,6,0.8457
+original,domestic,role,10,1.706e-05,5,1
+original,politics,name,10,0.008873,8,0.03711
+original,politics,pron,10,0.0001238,6,0.1309
+original,politics,title,10,1.662e-05,6,0.8457
+original,rights,name,10,0.006179,9,0.003906
+original,rights,pron,10,-0.0001844,0,0.001953
+original,rights,title,10,-2.415e-05,3,0.1934

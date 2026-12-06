@@ -1,0 +1,10 @@
+dataset,source,domain,unit,labels,chapters,docs,units / doc (median),units / doc (min),units / doc (max),words / doc (median),words / unit (median),labelled share
+90 documents,CNN/DM test + arXiv,"news, science",sentence,none,"4, 5, 6",90,36,4,636,775.5,20.92,
+ContractNLI,Koreeda & Manning 2021,NDAs,sentence,human: evidence spans,"7, 8",58,59.5,20,98,1206,11,0.2015
+CUAD,Hendrycks et al. 2021,commercial contracts,sentence,human: clause spans,"7, 8",59,65,23,140,1240,12,0.08935
+Inspec,Hulth 2003,scientific abstracts,word,human: author keyphrases,"7, 8",150,122,60,198,122,,0.1871
+CNN/DM highlights,See et al. 2017,news,sentence,human: abstractive highlights,"6, 7",300,25,15,58,589.5,20,
+CNN/DM oracle,TransformerSum,news,sentence,ROUGE oracle,8,200,29,13,82,681,22,0.08355
+WikiHow,TransformerSum,how-to guides,sentence,ROUGE oracle,8,300,26,13,58,457.5,16,0.09227
+arXiv-PubMed,TransformerSum,scientific papers,sentence,ROUGE oracle,8,80,68,30,100,1893,25,0.04467
+CC-News (bias),CC-News,news,sentence,none (inserted sentence),6,100,18,13,39,427,20,

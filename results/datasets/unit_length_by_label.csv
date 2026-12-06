@@ -1,0 +1,7 @@
+dataset,unlabelled,labelled,ratio
+ContractNLI,5,30,6
+CUAD,11,25,2.273
+CNN/DM oracle,22,24,1.091
+WikiHow,16,17,1.062
+arXiv-PubMed,25,29,1.16
+Inspec (characters per word),4,8,2

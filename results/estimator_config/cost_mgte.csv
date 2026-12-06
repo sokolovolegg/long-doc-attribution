@@ -1,0 +1,10 @@
+level,length,n_units,calls_4n,calls_lasso8n,sec_4n,sec_lasso8n
+semantic,short,10.57,495.9,512.6,12.22,12.56
+semantic,medium,23.43,93.73,168.1,5.1,8.481
+semantic,long,83.97,335.9,632.9,165.9,308.3
+sentence,short,16.23,305.3,346.5,5.029,5.978
+sentence,medium,36.5,146,267.8,7.813,13.44
+sentence,long,95.72,382.9,723.2,119.1,220.5
+token,short,22.97,115.1,184.4,2.709,4.225
+token,medium,50.5,202,375.4,11.27,18.84
+token,long,111.4,445.5,845.7,89.07,158.8
