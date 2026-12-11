@@ -375,3 +375,18 @@ def deletion_old_vs_new(m, U, meta, old_attr, new_attr, keys, grid, R):
             rows.append(dict(doc=d, lv=lv, n=len(u), bucket=meta.loc[d, "length_bucket"], version=k_, faith_top=ft, faith_bottom=fb))
     print("skipped (do not fit the window):", skipped)
     return pd.DataFrame(rows)
+
+class Oracle:
+    def __init__(s, m, units):
+        s.m, s.u, s.n = m, list(units), len(units)
+        s.f = enc(m, [" ".join(s.u)])[0]
+        s.v_full = float(s.f @ s.f)
+
+    def v(s, Z):
+        Z = np.atleast_2d(Z).astype(bool)
+        t = [" ".join(u for u, k in zip(s.u, z) if k) for z in Z]
+        out = np.zeros(len(t))
+        keep = [i for i, x in enumerate(t) if x.strip()]   # v(empty) = 0
+        if keep:
+            out[keep] = enc(s.m, [t[i] for i in keep]) @ s.f
+        return out
